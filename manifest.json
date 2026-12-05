@@ -1,0 +1,288 @@
+{
+  "manifest_version": "1.13.0",
+  "generated": "2026-08-08",
+  "product": "LindaAI",
+  "update_base_url": "https://raw.githubusercontent.com/WiseSaucy/lindaai-updates/main",
+  "copyright": "\u00a9 2026 LindaAI \u2014 Built by Daniel Wise",
+  "notes": "This file is served at https://raw.githubusercontent.com/WiseSaucy/lindaai-updates/main/manifest.json. Customers' /lindaai-update skill reads it to know which skills/versions are available. To ship an update: bump the version here, push the updated skill file to the CDN, and customers get it on next /lindaai-update run.",
+  "skills": {
+    "airbnb-underwriting": {
+      "version": "1.0.0",
+      "min_tier": "gold"
+    },
+    "brain-dump": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "client-onboarding": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "coliving-underwriting": {
+      "version": "1.0.0",
+      "min_tier": "gold"
+    },
+    "competitor-analysis": {
+      "version": "1.0.0",
+      "min_tier": "silver"
+    },
+    "content-batch": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "content-repurpose": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "contract-review": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "deal-analyzer": {
+      "version": "1.0.0",
+      "min_tier": "gold"
+    },
+    "deal-marketing-package": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "deep-research": {
+      "version": "1.0.0",
+      "min_tier": "silver"
+    },
+    "discord-setup": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "email-drafter": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "financial-snapshot": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "follow-up": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "healthcheck": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "hiring-screener": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "inbox-triage": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "investment-calculator": {
+      "version": "1.0.0",
+      "min_tier": "gold"
+    },
+    "invoice-generator": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "iron-horse": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "kajabi-scraper": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "kpi-dashboard": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "lead-tracker": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "linda-post-walkthrough": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "linda-postiz-post": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "linda-social-post": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "market-research": {
+      "version": "1.0.0",
+      "min_tier": "silver"
+    },
+    "meeting-prep": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "meeting-to-actions": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "morning-briefing": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "negotiation-prep": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "networking-intel": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "personal-brand-audit": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "pipeline-sync": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "project-pulse": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "property-research": {
+      "version": "1.0.0",
+      "min_tier": "gold"
+    },
+    "rental-analysis": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "rooster-setup": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "seller-outreach-drafter": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "social-media-calendar": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "sop-builder": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "swot-analysis": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "travel-plan": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "update-manager": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "voice": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "voice-to-contract": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "weekly-review": {
+      "version": "1.0.0",
+      "min_tier": "bronze"
+    },
+    "youtube-transcribe": {
+      "version": "1.0.0",
+      "min_tier": "silver"
+    },
+    "linda-autopilot": {
+      "version": "1.2.1",
+      "min_tier": "gold"
+    },
+    "linda-approvals": {
+      "version": "1.0.0",
+      "min_tier": "gold"
+    }
+  },
+  "agents": {
+    "bandit": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "inkslinger": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "sheriff": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "doc": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "drawl": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "wrangler": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "tally": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "mercantile": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "closer": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "grit": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "scout": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "compass": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "holler": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "ranger": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "pony": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "bullhorn": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "rooster": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    },
+    "forge": {
+      "version": "1.0.0",
+      "min_tier": "platinum"
+    }
+  }
+}

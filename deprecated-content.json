@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-09-23",
+  "description": "Files/folders to DELETE from every customer's LindaAI folder on /linda-sync. Paths are relative to the customer's LindaAI-{Tier}/ folder root.",
+  "remove": [
+    {
+      "path": "packs/credit-repair",
+      "reason": "Pack retired from the customer product",
+      "deprecated_at": "2026-05-20"
+    },
+    {
+      "path": ".claude/agents/mender.md",
+      "reason": "Agent retired from the customer product",
+      "deprecated_at": "2026-05-20"
+    },
+    {
+      "path": ".claude/agents/avatars/mender.png",
+      "reason": "Avatar for a retired agent",
+      "deprecated_at": "2026-05-20"
+    },
+    {
+      "path": ".claude/agents/ledger.md",
+      "reason": "Agent retired from the customer product",
+      "deprecated_at": "2026-05-20"
+    },
+    {
+      "path": ".claude/agents/avatars/ledger.png",
+      "reason": "Avatar for a retired agent",
+      "deprecated_at": "2026-05-20"
+    },
+    {
+      "path": ".claude/skills/linda-taxprep",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-05-20"
+    },
+    {
+      "path": ".claude/skills/linda-deductions",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-05-20"
+    },
+    {
+      "path": ".claude/skills/linda-dispute",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-05-20"
+    },
+    {
+      "path": ".claude/skills/linda-bureauping",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-05-20"
+    },
+    {
+      "path": ".claude/skills/linda-creditcoach",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-05-20"
+    },
+    {
+      "path": ".claude/skills/linda-creditclient",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-05-20"
+    },
+    {
+      "path": ".claude/skills/linda-licenses",
+      "reason": "Admin tooling — not part of the customer product",
+      "deprecated_at": "2026-06-03"
+    },
+    {
+      "path": "packs/grant-hunter",
+      "reason": "Pack retired from the customer product",
+      "deprecated_at": "2026-06-28"
+    },
+    {
+      "path": ".claude/skills/linda-granthunt",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-06-28"
+    },
+    {
+      "path": ".claude/skills/linda-grantfit",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-06-28"
+    },
+    {
+      "path": ".claude/skills/linda-grantwrite",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-06-28"
+    },
+    {
+      "path": ".claude/skills/linda-grantbudget",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-06-28"
+    },
+    {
+      "path": ".claude/skills/linda-granttrack",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-06-28"
+    },
+    {
+      "path": ".claude/skills/linda-samgov",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-06-28"
+    },
+    {
+      "path": ".claude/skills/grant-writer",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-06-28"
+    },
+    {
+      "path": ".claude/skills/grant-finder",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-06-28"
+    },
+    {
+      "path": ".claude/skills/grant-eligibility",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-06-28"
+    },
+    {
+      "path": ".claude/skills/grant-budget-builder",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-06-28"
+    },
+    {
+      "path": ".claude/skills/grant-tracker",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-06-28"
+    },
+    {
+      "path": ".claude/skills/sam-gov-setup",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-06-28"
+    },
+    {
+      "path": ".claude/skills/rv-park-underwriting",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-07-13"
+    },
+    {
+      "path": ".claude/skills/rv-park-autofill",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-07-13"
+    },
+    {
+      "path": ".claude/skills/underwrite-deal",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-07-13"
+    },
+    {
+      "path": ".claude/skills/deal-report",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-07-13"
+    },
+    {
+      "path": ".claude/skills/video-scrape",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-07-13"
+    },
+    {
+      "path": ".claude/skills/linda-rvpark",
+      "reason": "Skill retired from the customer product",
+      "deprecated_at": "2026-07-13"
+    },
+    {
+      "path": "packs/real-estate-pro/skills/linda-rvpark",
+      "reason": "Pack retired from the customer product",
+      "deprecated_at": "2026-07-13"
+    },
+    {
+      "path": "linda-bridges/telegram",
+      "reason": "Telegram bridge retired 2026-07-13 — Discord is the one mobile bridge",
+      "deprecated_at": "2026-08-05"
+    },
+    {
+      "path": "bridges/telegram",
+      "reason": "Telegram bridge retired (pre-rename folder name)",
+      "deprecated_at": "2026-08-05"
+    },
+    {
+      "path": ".claude/skills/linda-telegram-setup",
+      "reason": "Telegram setup skill retired — use /linda-discord-setup",
+      "deprecated_at": "2026-08-05"
+    },
+    {
+      "path": "customer-guides/Let-Linda-Text-People-SMS.pdf",
+      "reason": "SMS guide pulled — capability not shipped yet",
+      "deprecated_at": "2026-08-05"
+    }
+  ],
+  "notes": "Each entry under remove[] is deleted from every LindaAI install on its next /linda-sync. Paths are relative to the LindaAI-{Tier}/ folder root."
+}
