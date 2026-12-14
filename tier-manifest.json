@@ -200,7 +200,7 @@
     },
     "trial": {
       "display_name": "LindaAI 30-Day Trial (Silver)",
-      "tagline": "Full Silver tier for 30 days. Then upgrade to keep it.",
+      "tagline": "Silver tier for 30 days. Linda's voice comes with every paid plan. Upgrade to keep it.",
       "duration_days": 30,
       "ships_as_tier": "silver",
       "max_skills": null,
